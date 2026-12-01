@@ -4,26 +4,26 @@
 
 ## Documentation
 
-- [Documentation](https://shadcn-ui-starter.vercel.app/docs)
-- [Components](https://shadcn-ui-starter.vercel.app/docs/components)
-- [Changelog](https://shadcn-ui-starter.vercel.app/docs/changelog)
+- [Documentation](https://shadcnui-starter.vercel.app/docs)
+- [Components](https://shadcnui-starter.vercel.app/docs/components)
+- [Changelog](https://shadcnui-starter.vercel.app/docs/changelog)
 
 ## Components
 
-- [Button](https://shadcn-ui-starter.vercel.app/docs/components/button): A button triggers an action, submits a form, or performs another user-initiated operation.
+- [Button](https://shadcnui-starter.vercel.app/docs/components/button): A button triggers an action, submits a form, or performs another user-initiated operation.
 
 ## Installation
 
 Use the official shadcn CLI with the registry URLs:
 
 ```bash
-npx shadcn@latest add https://shadcn-ui-starter.vercel.app/r/button.json
+npx shadcn@latest add https://shadcnui-starter.vercel.app/r/button.json
 ```
 
 ## Source
 
 - [GitHub](https://github.com/akkaldhami/shadcn-ui-starter)
-- [Website](https://shadcn-ui-starter.vercel.app)
+- [Website](https://shadcnui-starter.vercel.app)
 - [Built by Akkal Dhami](https://akkal.com.np)
 
 ## Tech stack

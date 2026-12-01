@@ -237,8 +237,11 @@ export const mdxComponents = {
     const isNpmCommand = __npm__ && __yarn__ && __pnpm__ && __bun__
     if (isNpmCommand) {
       return (
-        <PackageManagerTabs
-          command={__npm__ || __yarn__ || __pnpm__ || __bun__}
+        <CodeBlockCommand
+          __npm__={__npm__}
+          __yarn__={__yarn__}
+          __pnpm__={__pnpm__}
+          __bun__={__bun__}
         />
       )
     }
