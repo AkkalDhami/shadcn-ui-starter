@@ -1,0 +1,19 @@
+{
+  "$schema": "https://ui.shadcn.com/schema/registry.json",
+  "name": "shadcn-ui-starter",
+  "homepage": "https://shadcn-ui-starter.vercel.app",
+  "items": [
+    {
+      "name": "button",
+      "type": "registry:component",
+      "title": "Button",
+      "description": "A button triggers an action, submits a form, or performs another user-initiated operation.",
+      "files": [
+        {
+          "path": "src/registry/button.tsx",
+          "type": "registry:ui"
+        }
+      ]
+    }
+  ]
+}
