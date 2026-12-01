@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 
-const DEFAULT_SITE_URL = "https://shadcn-ui-starter.vercel.app"
+const DEFAULT_SITE_URL = "https://shadcnui-starter.vercel.app"
 
 
 export const siteConfig = {
