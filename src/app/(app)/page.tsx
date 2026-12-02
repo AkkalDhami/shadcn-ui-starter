@@ -1,18 +1,19 @@
 import Link from "next/link"
 import type { Route } from "next"
-import { ArrowRightIcon, GithubLogoIcon } from "@phosphor-icons/react/ssr"
+import { ArrowRightIcon } from "@phosphor-icons/react/ssr"
 
 import { Container } from "@/components/shared/container"
 import { LogoIcon } from "@/components/shared/logo"
 import { Heading } from "@/components/ui/heading"
 import { buttonVariants } from "@/components/ui/button"
 import { siteConfig } from "@/lib/seo"
+import { Footer } from "@/components/layouts/footer"
 
 export default function Page() {
   return (
     <Container className="flex min-h-[calc(100vh-4rem)] items-center justify-center px-6">
       <div className="mx-auto flex max-w-3xl flex-col items-center gap-8 text-center">
-        <LogoIcon className="size-20 text-foreground" />
+        <LogoIcon className="size-14 text-foreground sm:size-20" />
 
         <div className="space-y-5">
           <p className="text-sm font-medium text-muted-foreground">
@@ -34,39 +35,19 @@ export default function Page() {
         <div className="flex flex-wrap items-center justify-center gap-3">
           <Link
             href={"/docs" as Route}
-            className={buttonVariants({ size: "lg" })}
+            className={buttonVariants({ variant: "default" })}
           >
             Get started
             <ArrowRightIcon aria-hidden />
           </Link>
           <Link
             href={"/docs/components" as Route}
-            className={buttonVariants({ variant: "outline", size: "lg" })}
+            className={buttonVariants({ variant: "outline" })}
           >
             Browse components
           </Link>
-          <a
-            href={siteConfig.github}
-            target="_blank"
-            rel="noreferrer"
-            className={buttonVariants({ variant: "ghost", size: "lg" })}
-          >
-            <GithubLogoIcon aria-hidden />
-            GitHub
-          </a>
         </div>
-
-        <p className="text-sm text-muted-foreground">
-          Created by{" "}
-          <a
-            href={siteConfig.author.url}
-            target="_blank"
-            rel="noreferrer"
-            className="font-medium text-foreground underline-offset-4 hover:underline"
-          >
-            {siteConfig.author.name}
-          </a>
-        </p>
+        <Footer />
       </div>
     </Container>
   )
