@@ -6,9 +6,9 @@ const DEFAULT_SITE_URL = "https://shadcnui-starter.vercel.app"
 export const siteConfig = {
   name: "shadcn-ui-starter",
   shortName: "shadcn/ui starter",
-  tagline: "A production-ready shadcn/ui and Fumadocs starter by Akkal Dhami.",
+  tagline: "A production-ready shadcn/ui and fumadocs starter by Akkal Dhami.",
   description:
-    "Build beautiful documentation and component registries with shadcn-ui-starter by Akkal Dhami. Powered by Next.js, Tailwind CSS, shadcn/ui, and Fumadocs.",
+    "Build beautiful documentation and component registries with shadcn-ui-starter by Akkal Dhami. Powered by Next.js, Tailwind CSS, shadcn/ui, and fumadocs.",
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? DEFAULT_SITE_URL).replace(
     /\/$/,
     ""

@@ -9,7 +9,7 @@ function stripFrontmatter(raw: string): string {
   return match ? raw.slice(match[0].length) : raw
 }
 
-export async function getPageMarkdown(slug: string[]): Promise<string | null> {
+export async function getPageMarkdown(slug?: string[]): Promise<string | null> {
   const page = source.getPage(slug)
 
   if (!page) return null
