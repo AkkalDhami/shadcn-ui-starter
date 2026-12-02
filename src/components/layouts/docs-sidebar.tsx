@@ -158,9 +158,6 @@ function SidebarGroup({
 }
 
 function SidebarItems({ tree }: { tree: PageTree.Root }) {
-  console.log({
-    links: tree.children,
-  })
 
   return (
     <>

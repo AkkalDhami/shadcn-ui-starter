@@ -2,7 +2,7 @@ import { readFile } from "node:fs/promises"
 import path from "node:path"
 import { source } from "@/lib/source"
 
-const CONTENT_DIR = path.join(process.cwd(), "content/docs")
+const CONTENT_DIR = path.join(process.cwd(), "src/content/docs")
 
 function stripFrontmatter(raw: string): string {
   const match = raw.match(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/)
@@ -14,7 +14,7 @@ export async function getPageMarkdown(slug?: string[]): Promise<string | null> {
 
   if (!page) return null
 
-  const filePath = page.absolutePath ?? path.join(CONTENT_DIR, page.path)
+  const filePath = path.join(CONTENT_DIR, page.path)
   const raw = await readFile(filePath, "utf8")
   const body = stripFrontmatter(raw).trim()
 

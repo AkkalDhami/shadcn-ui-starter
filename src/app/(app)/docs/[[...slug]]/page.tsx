@@ -127,7 +127,6 @@ export default async function Page(props: PageProps<"/docs/[[...slug]]">) {
                       variant="secondary"
                       size="icon-sm"
                       nativeButton={false}
-                      className="extend-touch-target size-8 shadow-none md:size-9"
                       render={
                         <Link href={neighbours.previous.url as Route}>
                           <ArrowLeftIcon />
@@ -141,7 +140,6 @@ export default async function Page(props: PageProps<"/docs/[[...slug]]">) {
                       variant="secondary"
                       size="icon-sm"
                       nativeButton={false}
-                      className="extend-touch-target size-8 shadow-none md:size-9"
                       render={
                         <Link href={neighbours.next.url as Route}>
                           <span className="sr-only">Next</span>
