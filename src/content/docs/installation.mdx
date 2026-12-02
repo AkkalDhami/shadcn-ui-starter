@@ -1,0 +1,96 @@
+---
+title: Installation
+description: Set up shadcn-ui-starter and add or publish components with its shadcn-compatible registry.
+---
+
+## Building Your Component
+
+<Steps>
+
+  <Step>Fork the template</Step>
+
+  Fork the [shadcn-ui-starter repository](https://github.com/akkaldhami/shadcn-ui-starter)
+  to your GitHub account, then clone your fork:
+
+  ```bash
+  git clone https://github.com/<your-username>/shadcn-ui-starter.git
+  cd shadcn-ui-starter
+  ```
+
+  <Step>Install dependencies</Step>
+
+  Use Node.js 20.18.1 or later. Install dependencies and start the development
+  server:
+
+  ```bash
+  pnpm install
+  pnpm dev
+  ```
+
+  Open [http://localhost:3000](http://localhost:3000) to view the site.
+
+  <Step>Create your component</Step>
+
+  Add and export your component under `src/registry/`, for example
+  `src/registry/alert.tsx`. Include the imports and package dependencies it needs.
+
+  <Step>Update `registry.json`</Step>
+
+  Add an item to the existing `items` array in the root `registry.json`:
+
+  ```json title="registry.json"
+  {
+    "name": "alert",
+    "type": "registry:component",
+    "title": "Alert",
+    "description": "Displays a brief message to the user.",
+    "dependencies": ["@base-ui/react"],
+    "files": [
+      {
+        "path": "src/registry/alert.tsx",
+        "type": "registry:ui",
+        "target": "components/ui/alert.tsx"
+      }
+    ]
+  }
+  ```
+
+  Set `path` to the source file. List package dependencies in `dependencies`, and
+  use `registryDependencies` when the component relies on another item in this
+  registry.
+
+  <Step>Build and deploy</Step>
+
+  Build the registry to generate `public/r/alert.json`:
+
+  ```bash
+  pnpm registry:build
+  ```
+
+  Test it from a separate shadcn-compatible app while the starter is running:
+
+  ```bash
+  npx shadcn@latest add http://localhost:3000/r/alert.json
+  ```
+
+  Include the generated JSON in your deployment, then deploy the starter. The
+  component will be available at
+  `https://shadcnui-starter.vercel.app/r/alert.json`.
+
+</Steps>
+
+
+## Installing Components
+
+Use the shadcn CLI from your app to add a component from the published registry.
+For example, install the Button:
+
+```bash
+npx shadcn@latest add https://shadcnui-starter.vercel.app/r/alert.json
+```
+
+#### Usage
+
+```tsx
+import { Alert } from "@/components/ui/alert";
+```
