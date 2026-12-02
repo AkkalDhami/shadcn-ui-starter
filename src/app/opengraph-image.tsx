@@ -65,7 +65,7 @@ export default function OpenGraphImage() {
             lineHeight: 1.4,
           }}
         >
-          A production-ready shadcn/ui and Fumadocs starter with accessible
+          A production-ready shadcn/ui and fumadocs starter with accessible
           React components and a shadcn-compatible registry.
         </div>
       </div>
