@@ -1,8 +1,8 @@
 # shadcn-ui-starter
 
-A production-ready shadcn/ui and Fumadocs starter by **Akkal Dhami**.
+A production-ready shadcn/ui and fumadocs starter by **Akkal Dhami**.
 
-Built with Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, and Fumadocs. It includes accessible React components, a shadcn-compatible registry, live previews, playgrounds, and SEO-ready documentation pages.
+Built with Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, and fumadocs. It includes accessible React components, a shadcn-compatible registry, live previews, playgrounds, and SEO-ready documentation pages.
 
 ![shadcn-ui-starter](./public/hero.png)
 

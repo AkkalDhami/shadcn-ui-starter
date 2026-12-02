@@ -1,6 +1,6 @@
 # shadcn-ui-starter
 
-> A production-ready shadcn/ui and Fumadocs starter by Akkal Dhami, with accessible React components and a shadcn-compatible registry.
+> A production-ready shadcn/ui and fumadocs starter by Akkal Dhami, with accessible React components and a shadcn-compatible registry.
 
 ## Documentation
 
@@ -28,4 +28,4 @@ npx shadcn@latest add https://shadcnui-starter.vercel.app/r/button.json
 
 ## Tech stack
 
-Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, and Fumadocs.
+Next.js, React, TypeScript, Tailwind CSS, shadcn/ui, andfumadocs.
